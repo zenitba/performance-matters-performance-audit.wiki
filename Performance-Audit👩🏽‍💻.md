@@ -93,4 +93,7 @@ Een volgend probleem is dat de afbeeldingen geen expliciete width en height hebb
 Een lange levensduur voor het cachegeheugen kan herhaalde bezoeken aan je pagina versnellen.
 >https://developer.chrome.com/docs/lighthouse/performance/uses-long-cache-ttl/?utm_source=lighthouse&utm_medium=lr
 
+**feedback**
+First Contentful Paint (FCP)
 
+_FCP meet hoe lang het duurt voordat de browser het eerste stuk DOM-inhoud weergeeft nadat een gebruiker naar de pagina heeft genavigeerd._
