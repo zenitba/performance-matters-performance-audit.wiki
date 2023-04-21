@@ -4,11 +4,20 @@ Voor het onderzoeken van prestaties heb ik de website van Vini Mini geanalyseerd
 
 **Voor het onderzoek zal ik inzoomen op deze vijf metrics om prestaties/performance van een website te optimaliseren:**
 
-* Largest Contentful Paint (LCP)
-* Cumulative Layout Shift (CLS)
-* First Contentful Paint (FCP)
-* Speed Index (SI)
-* Total Blocking Time (TBT)
+* **Largest Contentful Paint (LCP)**
+LCP meet wanneer het grootste inhoudselement in de viewport op het scherm wordt weergegeven. Dit benadert wanneer de hoofdinhoud van de pagina zichtbaar is voor gebruikers.
+
+* **Cumulative Layout Shift (CLS)**
+CLS meet de beweging van zichtbare elementen binnen de viewport. Het is een meting voor de grootste uitbarsting van lay-outverschuivingsscores voor elke onverwachte lay-outverschuiving die optreedt gedurende de gehele levensduur van een pagina.
+
+* **First Contentful Paint (FCP)**
+FCP meet hoe lang het duurt voordat de browser het eerste stuk DOM-inhoud weergeeft nadat een gebruiker naar de pagina heeft genavigeerd.
+
+* **Speed Index (SI)**
+Speed Index meet hoe snel inhoud visueel wordt weergegeven tijdens het laden van de pagina.
+
+* **Total Blocking Time (TBT)**
+TBT meet de totale hoeveelheid tijd dat een pagina is geblokkeerd om te reageren op gebruikersinvoer, zoals muisklikken, schermtikken of toetsenborddrukken. 
 
 **Resultaat uit de PageSpeed Insights voor desktop**
 
@@ -93,7 +102,4 @@ Een volgend probleem is dat de afbeeldingen geen expliciete width en height hebb
 Een lange levensduur voor het cachegeheugen kan herhaalde bezoeken aan je pagina versnellen.
 >https://developer.chrome.com/docs/lighthouse/performance/uses-long-cache-ttl/?utm_source=lighthouse&utm_medium=lr
 
-**feedback**
-First Contentful Paint (FCP)
 
-_FCP meet hoe lang het duurt voordat de browser het eerste stuk DOM-inhoud weergeeft nadat een gebruiker naar de pagina heeft genavigeerd._
