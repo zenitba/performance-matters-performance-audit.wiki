@@ -34,6 +34,14 @@ Voor het onderzoeken van prestaties heb ik de website van Vini Mini geanalyseerd
 
 <img width="151" alt="Schermafbeelding 2023-04-20 om 21 12 26" src="https://user-images.githubusercontent.com/112856019/233464636-e82b50fc-5335-4a68-8cd6-aee611078095.png">
 
+**Hoe je de snelheid kan verbeteren is eigenlijk door Diagnostic Audits te doen.**
+
+* Verzend alleen de code die uw gebruikers nodig hebben door codesplitsing te implementeren.
+
+* Verklein en comprimeer uw code.
+
+* Verwijder ongebruikte code.
+
 **Total Blocking Time (TBT)**
 
 <img width="156" alt="Schermafbeelding 2023-04-20 om 21 12 11" src="https://user-images.githubusercontent.com/112856019/233464587-cec1ac86-ba96-4e4f-8d49-afda1d10680b.png">
